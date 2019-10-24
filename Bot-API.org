@@ -1,4 +1,3 @@
-`
 
 Install-Module -Name Az -AllowClobber -Scope CurrentUser
 
@@ -26,4 +25,4 @@ $PropertiesObject = @{
     branch = "master";
     isManualIntegration = "true";
 }
-Set-AzResource -PropertyObject $PropertiesObject -ResourceGroupName TestInsightGroup -ResourceType Microsoft.CognitiveServices -ResourceName $webappname/web -ApiVersion 2015-08-01 -Force`
+Set-AzResource -PropertyObject $PropertiesObject -ResourceGroupName TestInsightGroup -ResourceType Microsoft.CognitiveServices -ResourceName $webappname/web -ApiVersion 2015-08-01 -Force
